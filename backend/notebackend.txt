@@ -1,0 +1,9 @@
+# Navigate to the backend folder
+cd backend
+
+# Initialize a Node.js project
+npm init -y
+
+# Install backend dependencies
+npm install express mysql2 cors
+npm install --save-dev nodemon
